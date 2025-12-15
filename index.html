@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>String Assignment</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f4f6f8;
+        padding: 20px;
+      }
+
+      div {
+        background: #ffffff;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #333;
+      }
+
+      input {
+        width: 65%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      input[type="number"] {
+        width: 25%;
+      }
+
+      button {
+        padding: 8px 15px;
+        background: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #0056b3;
+      }
+
+      p {
+        margin-top: 10px;
+        padding: 8px;
+        background: #f1f1f1;
+        border-radius: 5px;
+        color: #000;
+        word-wrap: break-word;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <div>
+      <h1>upper case</h1>
+      <input type="text" id="upper">
+      <button onclick="conertuppercase()">upper case</button>
+      <p id="resultupper"></p>
+    </div>
+
+    <div>
+      <h1>lower case</h1>
+      <input type="text" id="lower">
+      <button onclick="lowercase()">lower case</button>
+      <p id="resultlower"></p>
+    </div>
+
+    <div>
+      <h1>check length</h1>
+      <input type="text" id="length">
+      <button onclick="length()">length check</button>
+      <p id="lengt"></p>
+    </div>
+
+    <div>
+      <h1>reverse</h1>
+      <input type="text" id="reverse">
+      <button onclick="reversee()">reverse</button>
+      <p id="reverr"></p>
+    </div>
+
+    <div>
+      <h1>remove spaces</h1>
+      <input type="text" id="remove">
+      <button onclick="removee()">remove</button>
+      <p id="removeee"></p>
+    </div>
+
+    <div>
+      <h1>split</h1>
+      <input id="splitt" type="text">
+      <button onclick="splittt()">split</button>
+      <p id="lil"></p>
+    </div>
+
+    <div>
+      <h1>repeat</h1>
+      <input type="text" id="repat">
+      <input id="time" type="number">
+      <button onclick="reapet()">repeat</button>
+      <p id="pppppp"></p>
+    </div>
+
+    <div>
+      <h1>includes</h1>
+      <input type="text" id="includess">
+      <input type="text" id="inid">
+      <button onclick="includescheck()">includes</button>
+      <p id="ooo"></p>
+    </div>
+
+    <div>
+  <h1>replace</h1>
+  <input type="text" id="replace">
+  <input type="text" id="replacee" >
+  <input type="text" id="replaace" >
+  <button onclick="replacem()">replace</button>
+  <p id="dsds"></p>
+
+  <script>
+    function replacem(){
+      var ece = document.getElementById("replace").value;   
+      var rrr = document.getElementById("replacee").value;    
+      var qqq = document.getElementById("replaace").value;   
+
+      var uuu = ece.replace(qqq, rrr);   
+
+      document.getElementById("dsds").innerHTML = uuu;
+    }
+
+      function conertuppercase(){
+        var upar = document.getElementById("upper").value
+        document.getElementById("resultupper").innerHTML = upar.toUpperCase()
+      }
+
+      function lowercase(){
+        var viper = document.getElementById("lower").value
+        document.getElementById("resultlower").innerHTML = viper.toLowerCase()
+      }
+
+      function length(){
+        var len = document.getElementById("length").value
+        document.getElementById("lengt").innerHTML = len.length
+      }
+
+      function reversee(){
+        var rev = document.getElementById("reverse").value
+        document.getElementById("reverr").innerHTML = rev.split("").reverse().join("")
+      }
+
+      function removee(){
+        var reeee = document.getElementById("remove").value
+        document.getElementById("removeee").innerHTML = reeee.trim()
+      }
+
+      function splittt(){
+        var pppp = document.getElementById("splitt").value
+        document.getElementById("lil").innerHTML = pppp.split(" ")
+      }
+
+      function reapet(){
+        var re = document.getElementById("repat").value
+        var vr = document.getElementById("time").value
+        document.getElementById("pppppp").innerHTML = re.repeat(vr)
+      }
+
+      function includescheck(){
+        var kk = document.getElementById("includess").value
+        var ff = document.getElementById("inid").value
+        document.getElementById("ooo").innerHTML = kk.includes(ff)
+      }
+    </script>
+  </body>
+</html>
